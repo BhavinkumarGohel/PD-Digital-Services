@@ -19,7 +19,7 @@ const SITE_CONFIG = {
         { label: "Loans", href: "loan.html", icon: "fa-solid fa-hand-holding-dollar" },
         { label: "Insurance", href: "insurance.html", icon: "fa-solid fa-shield-heart" },
         { label: "Wealth", href: "wealth.html", icon: "fa-solid fa-chart-line" },
-        { label: "GST & Tax", href: "gst-tax.html", icon: "fa-solid fa-calculator" }
+        { label: "GST & Tax", href: "gst-tax.html", icon: "fa-solid fa-calculator" },
         { label: "Citizen Desk", href: "citizen-desk.html", icon: "fa-solid fa-id-card" }
     ],
 
