@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wealth, Mutual Funds, SIF, PMS, FDs & Demat | PD Digital Services (ARN - 326820)</title>
+    <meta name="description" content="AMFI-Registered Mutual Fund Distributor (ARN - 326820) in Zundal, Ahmedabad-Gandhinagar. SIP, Lumpsum, SIF, PMS, Corporate FDs, Bonds, Angel One Demat, Minor Demat & Goal-Based Financial Planning.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { 50: '#eef2ff', 100: '#e0e7ff', 600: '#4f46e5', 700: '#4338ca', 900: '#312e81', 950: '#1e1b4b' } } } } };
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <div id="site-header"></div>
+
+    <!-- Hero -->
+    <section class="hero-section text-white pt-10 sm:pt-14 pb-14 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 text-center lg:text-left space-y-4">
+                <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                    <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+                        <i class="fa-solid fa-certificate text-emerald-400 mr-1"></i> AMFI-Registered Mutual Fund Distributor (ARN - 326820)
+                    </span>
+                    <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-white/10 text-blue-100 border border-white/20">Authorized Angel One Partner</span>
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+                    Goal-Based Wealth Management, Mutual Funds, FDs, Demat & SIF/PMS Desk.
+                </h1>
+                <p class="text-blue-100/90 text-xs sm:text-base max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Structured investment execution and full lifecycle servicing for families, salaried professionals, NRIs, and business owners across Ahmedabad & Gandhinagar—from ₹500 SIPs to SIF (₹10L+) and PMS (₹50L+).
+                </p>
+                <div class="pt-1 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+                    <button onclick="openLeadModal('Goal-Based Financial Planning', 'Plan Your Financial Goals')" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-white text-brand-950 hover:bg-blue-50 font-bold text-xs sm:text-sm shadow-xl transition">
+                        Plan Your Financial Goals
+                    </button>
+                    <button onclick="openLeadModal('Existing Portfolio Review & KYC Update', 'Free Portfolio Health Check')" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 text-white font-bold text-xs sm:text-sm border border-indigo-400/40 transition">
+                        Free Portfolio Health Check
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 space-y-2 text-xs">
+                <div class="pb-2 border-b border-white/15">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300 block">Registered Distributor</span>
+                    <h2 class="text-base font-extrabold text-white">Bhavinkumar Gohel • ARN - 326820</h2>
+                </div>
+                <div class="flex justify-between bg-white/5 px-3 py-2 rounded-xl"><span>Mutual Funds & SIP</span><strong class="text-white">All Leading AMCs</strong></div>
+                <div class="flex justify-between bg-white/5 px-3 py-2 rounded-xl"><span>SIF & PMS Access</span><strong class="text-white">₹10L+ & ₹50L+ Tiers</strong></div>
+                <div class="flex justify-between bg-white/5 px-3 py-2 rounded-xl"><span>Demat & Minor Demat</span><strong class="text-white">Angel One Desk</strong></div>
+                <div class="flex justify-between bg-white/5 px-3 py-2 rounded-xl"><span>Fixed Income</span><strong class="text-white">AAA Corporate FDs & Bonds</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 Wealth Solutions -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+        <div class="mb-7">
+            <span class="text-brand-600 font-bold text-xs uppercase tracking-wider">Curated Product Suite</span>
+            <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-0.5">Investment & Wealth Solutions</h2>
+        </div>
+        <div id="wealthProductsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Goal-Based Planning -->
+    <section class="bg-white border-y border-slate-200/80 py-11 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+                <div>
+                    <span class="text-brand-600 font-bold text-xs uppercase tracking-wider">Structured Life-Stage Mapping</span>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Goal-Based Financial Planning</h2>
+                </div>
+                <button onclick="openLeadModal('Custom Goal-Based SIP Calculation', 'Calculate Goal SIP')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 hover:bg-brand-700 text-white transition self-start sm:self-auto">
+                    Request Goal SIP Calculation
+                </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5"><i class="fa-solid fa-graduation-cap text-indigo-600 mr-1.5"></i>Child Education & Marriage</h3>
+                    <p class="text-slate-600 leading-relaxed">Inflation-adjusted SIPs & Minor Demat folios built over 10–18 years for higher education.</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5"><i class="fa-solid fa-umbrella-beach text-emerald-600 mr-1.5"></i>Retirement & SWP Income</h3>
+                    <p class="text-slate-600 leading-relaxed">Build a retirement corpus and transition into a monthly Systematic Withdrawal Plan (SWP).</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5"><i class="fa-solid fa-house text-amber-600 mr-1.5"></i>Home Down Payment</h3>
+                    <p class="text-slate-600 leading-relaxed">Medium-term 3–7 year goal mapping using Hybrid Funds & AAA Corporate FDs.</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5"><i class="fa-solid fa-vault text-sky-600 mr-1.5"></i>Emergency & Tax Saving</h3>
+                    <p class="text-slate-600 leading-relaxed">Liquid/Arbitrage emergency buffer alongside Section 80C ELSS tax-saving funds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MFD Authorized Servicing for New & Existing Clients -->
+    <section id="mfd-services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+        <div class="mb-7">
+            <span class="text-brand-600 font-bold text-xs uppercase tracking-wider">Authorized Servicing Under ARN - 326820</span>
+            <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-0.5">What We Execute & Manage For New & Existing Clients</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 text-xs">
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900 pb-3 border-b border-slate-100 mb-3.5">
+                        <i class="fa-solid fa-user-plus text-brand-600 mr-2"></i>For New Clients & First-Time Investors
+                    </h3>
+                    <ul class="space-y-2.5 text-slate-600">
+                        <li><strong class="text-slate-900">• CKYC / KRA Verification & Re-KYC:</strong> Fresh digital KYC registration, PAN-Aadhaar seeding checks, and KRA validation across CVL, NDML, Karvy & CAMS.</li>
+                        <li><strong class="text-slate-900">• Risk Profiling & Asset Allocation:</strong> Mapping goals across Equity, Hybrid, Debt, Gold & Multi-Asset schemes.</li>
+                        <li><strong class="text-slate-900">• Paperless Folio & e-Mandate / NACH Setup:</strong> Instant AMC folio creation, OTM bank mandate registration, SIP Step-Up, STP & SWP setup.</li>
+                        <li><strong class="text-slate-900">• Minor & NRI / HUF Onboarding:</strong> Minor MF & Minor Demat setup with guardian KYC, Minor-to-Major conversion at 18, and NRI FATCA/PIS onboarding.</li>
+                    </ul>
+                </div>
+                <button onclick="openLeadModal('New Investor KYC & SIP Onboarding', 'New Investor Onboarding')" class="mt-5 w-full py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold transition">Start New Investor Onboarding</button>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900 pb-3 border-b border-slate-100 mb-3.5">
+                        <i class="fa-solid fa-sliders text-emerald-600 mr-2"></i>For Existing Investors & Family Portfolios
+                    </h3>
+                    <ul class="space-y-2.5 text-slate-600">
+                        <li><strong class="text-slate-900">• Consolidated Account Statement (CAS) Audit:</strong> Reviewing NSDL/CDSL/MFCentral holdings to spot overlap and asset drift.</li>
+                        <li><strong class="text-slate-900">• Nominee, Bank Mandate & Contact Updates:</strong> Updating mandatory nominees, primary bank accounts, mobile/email, and tax status across folios.</li>
+                        <li><strong class="text-slate-900">• SIP Pause, Top-Up, Switch & Redemption:</strong> Smooth execution of SIP changes, intra-scheme switches, and redemption tracking.</li>
+                        <li><strong class="text-slate-900">• Unit Transmission & Capital Gains Reports:</strong> Legal heir transmission paperwork, unclaimed dividend recovery, and FY-wise STCG/LTCG statements for ITR.</li>
+                    </ul>
+                </div>
+                <button onclick="openLeadModal('Existing Portfolio Servicing / Nominee / Bank Update', 'Existing Portfolio Service')" class="mt-5 w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition">Request Existing Portfolio Service</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <div id="shared-modals"></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/modals.js"></script>
+    <script>
+        const WEALTH_PRODUCTS = [
+            { title: "Mutual Funds (SIP, Lumpsum & SWP)", badge: "Start from ₹500/month", icon: "fa-solid fa-seedling", bullets: ["Equity, Index, Flexi-Cap, Mid/Small-Cap & Hybrid Funds", "Section 80C Tax-Saving ELSS & Liquid / Arbitrage Funds", "Automated SIP Step-Up, STP & Monthly SWP Cashflow"] },
+            { title: "Corporate FDs & Secured Bonds", badge: "Predictable Fixed Returns", icon: "fa-solid fa-building-columns", bullets: ["AAA / AA+ Rated NBFC & Corporate Fixed Deposits", "Monthly, Quarterly, Annual or Cumulative Payouts", "RBI Floating Rate Bonds, 54EC Capital Gain & Tax-Free Bonds"] },
+            { title: "Demat & Minor Demat Account", badge: "Angel One Authorized Desk", icon: "fa-solid fa-arrow-trend-up", bullets: ["Fast Paperless Individual Demat & Trading Account Setup", "Minor Demat Account for Long-Term Gifting & IPOs", "Demat Holding Consolidation, Nomination & KYC Assistance"] },
+            { title: "Specialized Investment Funds (SIF)", badge: "SEBI Regulated • Min. ₹10 Lakh", icon: "fa-solid fa-layer-group", bullets: ["Bridges the gap between traditional Mutual Funds and PMS", "Advanced Long-Short, Sector Rotation & Dynamic Strategies", "Ideal for HNI investors seeking flexible tactical allocation"] },
+            { title: "Portfolio Management Services (PMS)", badge: "SEBI Regulated • Min. ₹50 Lakh", icon: "fa-solid fa-briefcase", bullets: ["Concentrated, High-Conviction Direct Equity Portfolios", "Dedicated Institutional Fund Managers & Transparent Holdings", "Discretionary & Non-Discretionary Strategy Comparison"] },
+            { title: "Goal-Based Financial Planning", badge: "Personalized Family Roadmap", icon: "fa-solid fa-bullseye", bullets: ["Child Education, Marriage, Home & Retirement Corpus Mapping", "Risk Profiling, Emergency Fund & Tax-Efficient Rebalancing", "Annual Portfolio Review & Consolidated Family Reporting"] }
+        ];
+
+        renderSharedHeader('wealth.html');
+        renderSharedFooter();
+        injectSharedModals();
+
+        document.getElementById('wealthProductsGrid').innerHTML = WEALTH_PRODUCTS.map(item => `
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg transition p-5 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-start gap-3 mb-2.5">
+                        <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 flex items-center justify-center shrink-0"><i class="${item.icon}"></i></div>
+                        <div>
+                            <h3 class="font-extrabold text-base text-slate-900 leading-snug">${item.title}</h3>
+                            <p class="text-[11px] font-bold text-emerald-700 mt-0.5"><i class="fa-solid fa-circle-check mr-1"></i>${item.badge}</p>
+                        </div>
+                    </div>
+                    <ul class="mt-3 space-y-2 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        ${item.bullets.map(b => `<li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 text-[10px] mt-1"></i><span>${b}</span></li>`).join('')}
+                    </ul>
+                </div>
+                <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                    <button onclick="openLeadModal('${item.title}', 'Wealth Consultation')" class="text-xs font-bold text-brand-700 hover:text-brand-900">Book Consult &rarr;</button>
+                    <a href="${getWhatsAppUrl('Hi PD Digital Services, I want to enquire about: ' + item.title)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 hover:bg-emerald-600 text-emerald-700 hover:text-white border border-emerald-200 transition">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire
+                    </a>
+                </div>
+            </div>
+        `).join('');
+    </script>
+</body>
+</html>
