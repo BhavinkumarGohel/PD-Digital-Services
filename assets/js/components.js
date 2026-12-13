@@ -21,6 +21,8 @@ function toggleMobileMenu(forceState) {
 function renderSharedHeader(activePage = 'index.html') {
     const headerHost = document.getElementById('site-header');
     if (!headerHost) return;
+    // Allows the dark strip to scroll away while keeping the white menu bar frozen at the top
+    headerHost.className = "contents";
 
     const desktopLinks = SITE_CONFIG.navLinks.map(link => {
         const isActive = link.href === activePage;
