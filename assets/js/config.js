@@ -4,7 +4,7 @@ const SITE_CONFIG = {
     tagline: "Loans • Insurance • Wealth • Tax • Citizen Desk",
     proprietor: "Bhavinkumar Gohel",
     arn: "ARN - 326820",
-    phonePrimary: "919712087970",
+    phonePrimary: "919601333379",
     phoneDisplayPrimary: "+91 97120 87970",
     phoneDisplaySecondary: "+91 96013 33379",
     addressShort: "Maitri Lake View, E 27, Zundal, Gandhinagar 382421",
@@ -20,6 +20,7 @@ const SITE_CONFIG = {
         { label: "Insurance", href: "insurance.html", icon: "fa-solid fa-shield-heart" },
         { label: "Wealth", href: "wealth.html", icon: "fa-solid fa-chart-line" },
         { label: "GST & Tax", href: "gst-tax.html", icon: "fa-solid fa-calculator" }
+        { label: "Citizen Desk", href: "citizen-desk.html", icon: "fa-solid fa-id-card" }
     ],
 
     milestones: [
